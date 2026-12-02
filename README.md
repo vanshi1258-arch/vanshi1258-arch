@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Vanshika Sharma! 👋
 
-<!--
-**vanshi1258-arch/vanshi1258-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-Year B.Tech CSE Student  
+🔐 Specialisation: Cybersecurity
 
-Here are some ideas to get you started:
+### About Me
+* 🌱 Currently learning programming and computer science fundamentals.
+* 💻 Exploring Web Development and Cybersecurity.
+* 🚀 Interested in building real-world projects.
+* 🎯 Working towards becoming a skilled software professional.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+* C Programming
+* HTML & CSS
+* Python (Upcoming)
+
+### Goals
+* Build my first coding projects.
+* Participate in hackathons.
+* Contribute to open-source projects.
+
+### Connect With Me
+* GitHub: You're already here!
+
+---
+⭐ Thanks for visiting my profile!
